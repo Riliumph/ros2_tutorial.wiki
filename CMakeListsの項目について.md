@@ -31,3 +31,16 @@ Summary: 0 packages finished [1.54s]
   1 package failed: fibonacci
   1 package had stderr output: fibonacci
 ```
+
+## ament_target_dependencies
+実行ファイルのコンパイルターゲットに依存パッケージの情報を追加する。  
+ライブラリパス等をコンパイラに渡すために必要（TARGET_LINK_LIBRARIES等を呼ぶと同様）
+
+```CMakeList.txt
+ament_target_dependencies(${SRV_SRV_LIB}
+  "rclcpp"
+  "rclcpp_action"
+  "rclcpp_components"
+  "fibonacci_msg"
+)
+
