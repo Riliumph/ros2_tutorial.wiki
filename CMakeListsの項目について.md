@@ -17,6 +17,13 @@ ros_ws/
         └ ${export_target}Export-debug.cmake
 ```
 
+## `ament_package`
+
+colconエコシステムのresource indexにパッケージ情報を登録
+ROS2コマンドがパッケージを認識できるようになる
+
+最後に実行するべき
+
 ## `ament_target_dependencies`
 
 依存関係を下流のパッケージにエクスポートする。  
