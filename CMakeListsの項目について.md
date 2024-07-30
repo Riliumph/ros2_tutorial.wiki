@@ -132,3 +132,22 @@ fibonacci::FibonacciActionClient;lib/libfibonacci_action_client.so
   - デバッグ版の共有ライブラリのパス
   - 格納されているクラス名
   - etc
+
+## `ament_lint_auto_find_test_dependencies`
+
+テストの依存関係をチェックするマクロらしいが、これを有効化するとGoogle Testが必ず失敗する。  
+チュートリアルですら失敗する。
+
+```console
+Starting >>> fibonacci
+--- stderr: fibonacci                   
+Errors while running CTest
+Output from these tests are in: /workspaces/ros_ws/build/fibonacci/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+---
+Finished <<< fibonacci [0.17s]  [ with test failures ]
+
+Summary: 3 packages finished [0.91s]
+  1 package had stderr output: fibonacci
+  1 package had test failures: fibonacci
+```
